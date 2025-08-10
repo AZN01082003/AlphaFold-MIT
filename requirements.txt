@@ -1,0 +1,83 @@
+# Mini AlphaFold RL Drug Discovery - Dependencies
+# Optimized for hackathon constraints
+
+# Core ML/DL frameworks
+torch>=2.0.0
+numpy>=1.21.0
+transformers>=4.20.0
+
+# RL and optimization
+gymnasium>=0.28.0
+stable-baselines3>=2.0.0
+
+# Scientific computing
+scipy>=1.9.0
+scikit-learn>=1.1.0
+
+# Data handling
+pandas>=1.5.0
+h5py>=3.7.0
+
+# Visualization
+matplotlib>=3.6.0
+plotly>=5.10.0
+seaborn>=0.11.0
+
+# Progress bars and utilities
+tqdm>=4.64.0
+click>=8.0.0
+
+# Web demo (Streamlit)
+streamlit>=1.25.0
+streamlit-plotly>=0.0.1
+
+# Molecular informatics (optional - fallback available)
+rdkit-pypi>=2022.9.1
+
+# Protein structure (optional - for advanced features)
+biopython>=1.79
+
+# 3D visualization (optional - for demo)
+py3dmol>=1.8.0
+
+# Development and testing
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Jupyter for experimentation
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# File I/O
+requests>=2.28.0
+urllib3>=1.26.0
+
+# Configuration
+pyyaml>=6.0
+toml>=0.10.0
+
+# Logging
+loguru>=0.6.0
+
+# Performance monitoring
+psutil>=5.9.0
+memory-profiler>=0.60.0
+
+# Optional GPU acceleration
+# pytorch-lightning>=1.8.0  # Uncomment if using Lightning
+
+# For deployment (optional)
+# fastapi>=0.85.0
+# uvicorn>=0.18.0
+
+# Version constraints for stability
+# Prevent version conflicts common in hackathons
+torch-audio>=0.13.0
+torch-vision>=0.14.0
+
+# Pinned versions for reproducibility
+# Use these if you encounter version conflicts:
+# torch==2.0.1
+# transformers==4.30.2
+# streamlit==1.25.0
